@@ -7,3 +7,5 @@ The first step is to enter data:
 * The file PaysdAfrique.xlsx contains the five African regions, the population by country, and total population by region.
 * The file regionsAfrique.xlsx contains the incidence and fatality of the 10 most virulent cancers in Africa. These data were collected from Globocan WHO.
 * The file Medical_Devices_Africa.xlsx contains detailed data of Cancer Medical devices per 1,000,000 inhabitants in Central African region: Mammographs (MAM), Computed Tomography (CT), Magnetic Resonance Imaging (MRI), Positron Emission Tomography (PET), Gamma Camera or Nuclear Medicine (GC), Linear accelerator (LA), Radiotherapy (R) and Telecobalt unit (TU). From the population Pyramids of the various African countries (https://www.populationpyramid.net/), the data of Mammographs per 1,000,000 inhabitants was adjusted: The number of mammographs was multiplied by the population percentage of women between 50 and 69 years old.
+
+The second step is to install several libraries (in R and Python). See notebook details for the 10 main cancers. 
